@@ -1,16 +1,28 @@
-## Hi there 👋
+# Michael Caballero
 
-<!--
-**caballmi/caballmi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A developer interested in **operating systems** and **cybersecurity**.
+I enjoy learning how things work and building projects that 
+deepen my understanding of software and security.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** C, Python, JavaScript, TypeScript
+- **Interests:** Operating systems, systems programming, embedded systems, network security
+- **Currently learning**: C++ & CMake, Linux System administration, POSIX standards, professional website & blog
+
+## Projects
+
+- **[NextJS Dashboard](https://github.com/caballmi/nextjs-dashboard)**
+  A tutorial project that provides a basic understanding of NextJS and TypeScript
+
+- **[Minishell](https://github.com/caballmi/minishell)**
+  A basic shell that follows POSIX standards.
+
+## Writing 
+
+I'm working on building a site to host my projects and blog. This page will be updated whenever
+I get finished with that.
+
+## Find me
+
+- [LinkedIn](https://linkedin.com/in/caballmi)
